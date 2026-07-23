@@ -1,0 +1,4027 @@
+{
+  "dataset": "FG-NET",
+  "total_images": 1002,
+  "total_subjects": 82,
+  "total_time_seconds": 786.8,
+  "phase1_enrollment": {
+    "enrolled": 647,
+    "failed": 355,
+    "failures": [
+      {
+        "file": "001A28.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "001A29.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "001A33.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "002A07.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "002A12.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "002A16.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "002A21.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "002A23.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "002A38.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "003A18.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "003A35.JPG",
+        "error": "ImageTooBlurryError",
+        "detail": "Image is too blurry (Laplacian variance=4.8, threshold=5.0)"
+      },
+      {
+        "file": "004A26.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "004A28.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "004A37.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "004A40.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "004A48.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "004A51.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "004A62.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "005A45.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "006A42.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "006A51.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "006A61.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "006A67.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "007A23.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "008A03.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "008A17.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "008A29.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "008A33.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "009A00.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "009A01.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "009A13.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "009A14.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "010A04.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "010A07a.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "010A09.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "010A10.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "010A12.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "011A34.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "011A40.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "011A42.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "012A18.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "012A26.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "012A27.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "012A32.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "013A08.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "013A18.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "013A34.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "015A00.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "015A04.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "015A05.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "015A09.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "015A12.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "015A15.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "015A17.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "015A19.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "016A07.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "016A08.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "016A16.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "016A18.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "017A22.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "017A26.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "017A29.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "018A16.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "018A18.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "018A25.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "018A33.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "018A34.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "018A36.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "019A07.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "019A15.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "019A18.JPG",
+        "error": "ImageTooBlurryError",
+        "detail": "Image is too blurry (Laplacian variance=4.6, threshold=5.0)"
+      },
+      {
+        "file": "019A30.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "020A02.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "020A13.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "020A22.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "020A24.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "021A18.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "021A30.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "022A00.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "022A07.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "022A11.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "022A14.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "022A20.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "022A23.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "022A25.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "022A26.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "022A27.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "022A28.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "022A30.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "023A05.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "023A09.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "023A14.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "023A16.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "023A18.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "023A21.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "023A22.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "023A25.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "024A07.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "024A18.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "024A19.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "024A25.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "024A28.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "025A00.JPG",
+        "error": "ImageTooBlurryError",
+        "detail": "Image is too blurry (Laplacian variance=3.0, threshold=5.0)"
+      },
+      {
+        "file": "025A03.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "025A07.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "025A12.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "025A15.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "025A18.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "025A19.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "025A22.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "025A23.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "025A34.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "025A39.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "026A00.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "026A02.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "026A04.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "026A19.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "027A13.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "027A16.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "027A18.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "027A20.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "027A22.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "027A25.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "027A30.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "027A41.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "028A16.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "028A18.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "028A26.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "028A28.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "028A34.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "028A37.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "028A46.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "029A04.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "029A16.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "029A20.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "029A22.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "029A23.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "029A29.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "029A31.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "029A33.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "030A00.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "030A04.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "030A05.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "030A07.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "030A10.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "030A16.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "030A17.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "030A18.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "030A23.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "030A26.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "031A00.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "031A11.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "031A14.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "031A15.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "032A10.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "032A18.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "032A20.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "032A24.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "032A33.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "032A35.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "032A40.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "033A10.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "033A14.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "033A18.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "033A30.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "033A39.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "033A44.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "034A13.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "034A25.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "034A30.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "034A44.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "035A00.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "035A01.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "035A03.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "035A07.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "035A14.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "035A21.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "035A23a.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "036A00.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "036A03.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "036A19.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "037A00.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "037A19.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "038A00.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "038A14.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "039A05.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "039A07.JPG",
+        "error": "ImageTooBlurryError",
+        "detail": "Image is too blurry (Laplacian variance=3.6, threshold=5.0)"
+      },
+      {
+        "file": "039A17.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "039A52.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "040A00.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "040A06.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "040A19.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "041A00.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "041A02.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "041A04.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "041A19.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "041A20.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "041A21.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "041A24.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "042A00.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "042A01.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "042A04.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "042A08.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "042A10.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "042A14.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "042A24.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "042A28.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "043A00.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "043A10.JPG",
+        "error": "ImageTooBlurryError",
+        "detail": "Image is too blurry (Laplacian variance=4.9, threshold=5.0)"
+      },
+      {
+        "file": "043A17.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "043A23.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "044A05.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "044A21.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "044A25.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "045A17.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "045A19.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "045A25.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "045A28.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "045A32.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "045A40.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "045A43.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "045A48.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "046A00.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "046A01.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "046A02.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "046A06.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "046A17.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "046A18.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "046A20.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "047A05.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "047A09.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "047A11.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "047A13.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "047A20.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "047A23.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "047A27.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "047A33.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "047A45.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "048A00.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "048A18.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "048A33.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "048A46.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "048A50.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "048A54.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "049A05.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "049A15.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "050A14.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "050A16.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "050A18.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "050A22.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "051A00.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "051A02.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "051A08.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "051A15.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "051A17.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "051A18.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "051A24.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "052A10.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "052A13.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "052A14.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "052A16.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "052A17.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "052A19.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "053A15.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "054A06.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "054A16.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "054A17.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "054A18.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "054A19.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "057A00.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "058A01.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "059A02a.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "059A16.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "060A11.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "061A06.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "061A15.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "061A18.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "061A19.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "061A25.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "061A26.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "061A29.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "061A30.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "061A32.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "062A18.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "062A41.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "062A45.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "062A53.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "062A54.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "063A00.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "063A20.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "063A33.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "064A10.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "065A02a.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "065A02b.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "065A03a.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "065A04.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "065A06a.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "065A07a.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "065A07b.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "065A09.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "065A10.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "065A11.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "065A12.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "065A13.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "066A00.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "066A02a.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "066A03.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "066A04.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "066A06b.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "066A10.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "066A11.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "067A14.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "067A30.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "067A39.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "068A00.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "068A09.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "068A12.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "068A13.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "069A00.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "069A09.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "069A11.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "069A13.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "071A35.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "071A44.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "073A03.JPG",
+        "error": "ImageTooBlurryError",
+        "detail": "Image is too blurry (Laplacian variance=4.9, threshold=5.0)"
+      },
+      {
+        "file": "074A03.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "075A03.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "076A00.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "076A07.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "076A14.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "076A15.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "076A16.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "077A01.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "077A07.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "077A15.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "078A00.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "078A04.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "078A05.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "078A08.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "078A09.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "078A10.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "078A12.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "079A03.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "079A06.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "079A12.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "080A00.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "080A13.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "081A01.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "081A02.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "081A04.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "081A07.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "082A00.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "082A18.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "082A25.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      },
+      {
+        "file": "082A27.JPG",
+        "error": "NoFaceDetectedError",
+        "detail": "No face detected in the image"
+      }
+    ],
+    "time_seconds": 350.4
+  },
+  "phase2_self_match": {
+    "tested": 647,
+    "query_failures": 0,
+    "self_matches": 647,
+    "self_match_rate": 100.0,
+    "mismatches": [],
+    "time_seconds": 274.3
+  },
+  "phase3_age_cross_matching": {
+    "tested": 160,
+    "query_failures": 0,
+    "target_rank1": 1.9,
+    "target_rank5": 20.6,
+    "target_rank10": 43.1,
+    "subject_rank1": 88.8,
+    "subject_rank5": 95.6,
+    "subject_rank10": 98.8,
+    "by_age_gap": {
+      "0-5": {
+        "count": 4,
+        "target_rank1": 50.0,
+        "target_rank5": 100.0,
+        "target_rank10": 100.0,
+        "subject_rank1": 100.0,
+        "subject_rank5": 100.0,
+        "subject_rank10": 100.0
+      },
+      "6-10": {
+        "count": 8,
+        "target_rank1": 12.5,
+        "target_rank5": 62.5,
+        "target_rank10": 75.0,
+        "subject_rank1": 75.0,
+        "subject_rank5": 100.0,
+        "subject_rank10": 100.0
+      },
+      "11-20": {
+        "count": 78,
+        "target_rank1": 0.0,
+        "target_rank5": 23.1,
+        "target_rank10": 50.0,
+        "subject_rank1": 94.9,
+        "subject_rank5": 98.7,
+        "subject_rank10": 100.0
+      },
+      "21+": {
+        "count": 70,
+        "target_rank1": 0.0,
+        "target_rank5": 8.6,
+        "target_rank10": 28.6,
+        "subject_rank1": 82.9,
+        "subject_rank5": 91.4,
+        "subject_rank10": 97.1
+      }
+    },
+    "detail": [
+      {
+        "direction": "young_to_old",
+        "subject": "001",
+        "query_file": "001A02.JPG",
+        "query_age": 2,
+        "target_file": "001A43b.JPG",
+        "target_age": 43,
+        "age_gap": 41,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.398
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "001",
+        "query_file": "001A43b.JPG",
+        "query_age": 43,
+        "target_file": "001A02.JPG",
+        "target_age": 2,
+        "age_gap": 41,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.1507
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "002",
+        "query_file": "002A03.JPG",
+        "query_age": 3,
+        "target_file": "002A36.JPG",
+        "target_age": 36,
+        "age_gap": 33,
+        "target_rank": 8,
+        "target_distance": 0.6897,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.5151
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "002",
+        "query_file": "002A36.JPG",
+        "query_age": 36,
+        "target_file": "002A03.JPG",
+        "target_age": 3,
+        "age_gap": 33,
+        "target_rank": 9,
+        "target_distance": 0.6897,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.1865
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "003",
+        "query_file": "003A20.JPG",
+        "query_age": 20,
+        "target_file": "003A61.JPG",
+        "target_age": 61,
+        "age_gap": 41,
+        "target_rank": 8,
+        "target_distance": 0.4552,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2371
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "003",
+        "query_file": "003A61.JPG",
+        "query_age": 61,
+        "target_file": "003A20.JPG",
+        "target_age": 20,
+        "age_gap": 41,
+        "target_rank": 7,
+        "target_distance": 0.4552,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2209
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "004",
+        "query_file": "004A19.JPG",
+        "query_age": 19,
+        "target_file": "004A63.JPG",
+        "target_age": 63,
+        "age_gap": 44,
+        "target_rank": 4,
+        "target_distance": 0.7741,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3755
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "004",
+        "query_file": "004A63.JPG",
+        "query_age": 63,
+        "target_file": "004A19.JPG",
+        "target_age": 19,
+        "age_gap": 44,
+        "target_rank": 3,
+        "target_distance": 0.7741,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2597
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "005",
+        "query_file": "005A18.JPG",
+        "query_age": 18,
+        "target_file": "005A61.JPG",
+        "target_age": 61,
+        "age_gap": 43,
+        "target_rank": 9,
+        "target_distance": 0.5857,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3234
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "005",
+        "query_file": "005A61.JPG",
+        "query_age": 61,
+        "target_file": "005A18.JPG",
+        "target_age": 18,
+        "age_gap": 43,
+        "target_rank": 9,
+        "target_distance": 0.5857,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.357
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "006",
+        "query_file": "006A24.JPG",
+        "query_age": 24,
+        "target_file": "006A69.JPG",
+        "target_age": 69,
+        "age_gap": 45,
+        "target_rank": 7,
+        "target_distance": 0.4337,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2466
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "006",
+        "query_file": "006A69.JPG",
+        "query_age": 69,
+        "target_file": "006A24.JPG",
+        "target_age": 24,
+        "age_gap": 45,
+        "target_rank": 6,
+        "target_distance": 0.4337,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2042
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "007",
+        "query_file": "007A01.JPG",
+        "query_age": 1,
+        "target_file": "007A45.JPG",
+        "target_age": 45,
+        "age_gap": 44,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 6,
+        "same_subject_distance": 0.7612
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "007",
+        "query_file": "007A45.JPG",
+        "query_age": 45,
+        "target_file": "007A01.JPG",
+        "target_age": 1,
+        "age_gap": 44,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2431
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "008",
+        "query_file": "008A06.JPG",
+        "query_age": 6,
+        "target_file": "008A41.JPG",
+        "target_age": 41,
+        "age_gap": 35,
+        "target_rank": 18,
+        "target_distance": 0.6438,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3243
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "008",
+        "query_file": "008A41.JPG",
+        "query_age": 41,
+        "target_file": "008A06.JPG",
+        "target_age": 6,
+        "age_gap": 35,
+        "target_rank": 9,
+        "target_distance": 0.6438,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2573
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "009",
+        "query_file": "009A03.JPG",
+        "query_age": 3,
+        "target_file": "009A22b.JPG",
+        "target_age": 22,
+        "age_gap": 19,
+        "target_rank": 15,
+        "target_distance": 0.7295,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4599
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "009",
+        "query_file": "009A22b.JPG",
+        "query_age": 22,
+        "target_file": "009A03.JPG",
+        "target_age": 3,
+        "age_gap": 19,
+        "target_rank": 8,
+        "target_distance": 0.7295,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.1346
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "010",
+        "query_file": "010A01.JPG",
+        "query_age": 1,
+        "target_file": "010A18.JPG",
+        "target_age": 18,
+        "age_gap": 17,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.5789
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "010",
+        "query_file": "010A18.JPG",
+        "query_age": 18,
+        "target_file": "010A01.JPG",
+        "target_age": 1,
+        "age_gap": 17,
+        "target_rank": 23,
+        "target_distance": 0.8276,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3177
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "011",
+        "query_file": "011A02.JPG",
+        "query_age": 2,
+        "target_file": "011A30.JPG",
+        "target_age": 30,
+        "age_gap": 28,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4129
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "011",
+        "query_file": "011A30.JPG",
+        "query_age": 30,
+        "target_file": "011A02.JPG",
+        "target_age": 2,
+        "age_gap": 28,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2873
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "012",
+        "query_file": "012A04.JPG",
+        "query_age": 4,
+        "target_file": "012A36.JPG",
+        "target_age": 36,
+        "age_gap": 32,
+        "target_rank": 21,
+        "target_distance": 0.8115,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.6324
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "012",
+        "query_file": "012A36.JPG",
+        "query_age": 36,
+        "target_file": "012A04.JPG",
+        "target_age": 4,
+        "age_gap": 32,
+        "target_rank": 10,
+        "target_distance": 0.8115,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.331
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "013",
+        "query_file": "013A00.JPG",
+        "query_age": 0,
+        "target_file": "013A44.JPG",
+        "target_age": 44,
+        "age_gap": 44,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": null,
+        "same_subject_distance": null
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "013",
+        "query_file": "013A44.JPG",
+        "query_age": 44,
+        "target_file": "013A00.JPG",
+        "target_age": 0,
+        "age_gap": 44,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3216
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "014",
+        "query_file": "014A03.JPG",
+        "query_age": 3,
+        "target_file": "014A42.JPG",
+        "target_age": 42,
+        "age_gap": 39,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 20,
+        "same_subject_distance": 0.7813
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "014",
+        "query_file": "014A42.JPG",
+        "query_age": 42,
+        "target_file": "014A03.JPG",
+        "target_age": 3,
+        "age_gap": 39,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.1732
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "015",
+        "query_file": "015A01.JPG",
+        "query_age": 1,
+        "target_file": "015A14.JPG",
+        "target_age": 14,
+        "age_gap": 13,
+        "target_rank": 20,
+        "target_distance": 0.7323,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4147
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "015",
+        "query_file": "015A14.JPG",
+        "query_age": 14,
+        "target_file": "015A01.JPG",
+        "target_age": 1,
+        "age_gap": 13,
+        "target_rank": 7,
+        "target_distance": 0.7323,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4352
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "016",
+        "query_file": "016A01.JPG",
+        "query_age": 1,
+        "target_file": "016A19.JPG",
+        "target_age": 19,
+        "age_gap": 18,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4375
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "016",
+        "query_file": "016A19.JPG",
+        "query_age": 19,
+        "target_file": "016A01.JPG",
+        "target_age": 1,
+        "age_gap": 18,
+        "target_rank": 8,
+        "target_distance": 0.7634,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3584
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "017",
+        "query_file": "017A05.JPG",
+        "query_age": 5,
+        "target_file": "017A42.JPG",
+        "target_age": 42,
+        "age_gap": 37,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.413
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "017",
+        "query_file": "017A42.JPG",
+        "query_age": 42,
+        "target_file": "017A05.JPG",
+        "target_age": 5,
+        "age_gap": 37,
+        "target_rank": 16,
+        "target_distance": 0.8365,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3295
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "018",
+        "query_file": "018A06.JPG",
+        "query_age": 6,
+        "target_file": "018A29.JPG",
+        "target_age": 29,
+        "age_gap": 23,
+        "target_rank": 16,
+        "target_distance": 0.8069,
+        "same_subject_rank": 3,
+        "same_subject_distance": 0.6731
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "018",
+        "query_file": "018A29.JPG",
+        "query_age": 29,
+        "target_file": "018A06.JPG",
+        "target_age": 6,
+        "age_gap": 23,
+        "target_rank": 20,
+        "target_distance": 0.8069,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3265
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "019",
+        "query_file": "019A00.JPG",
+        "query_age": 0,
+        "target_file": "019A27.JPG",
+        "target_age": 27,
+        "age_gap": 27,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.59
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "019",
+        "query_file": "019A27.JPG",
+        "query_age": 27,
+        "target_file": "019A00.JPG",
+        "target_age": 0,
+        "age_gap": 27,
+        "target_rank": 14,
+        "target_distance": 0.8358,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2642
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "020",
+        "query_file": "020A04.JPG",
+        "query_age": 4,
+        "target_file": "020A36.JPG",
+        "target_age": 36,
+        "age_gap": 32,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4995
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "020",
+        "query_file": "020A36.JPG",
+        "query_age": 36,
+        "target_file": "020A04.JPG",
+        "target_age": 4,
+        "age_gap": 32,
+        "target_rank": 10,
+        "target_distance": 0.7773,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2914
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "021",
+        "query_file": "021A03.JPG",
+        "query_age": 3,
+        "target_file": "021A39.JPG",
+        "target_age": 39,
+        "age_gap": 36,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4414
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "021",
+        "query_file": "021A39.JPG",
+        "query_age": 39,
+        "target_file": "021A03.JPG",
+        "target_age": 3,
+        "age_gap": 36,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2557
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "022",
+        "query_file": "022A16.JPG",
+        "query_age": 16,
+        "target_file": "022A18.JPG",
+        "target_age": 18,
+        "age_gap": 2,
+        "target_rank": 1,
+        "target_distance": 0.3341,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3341
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "022",
+        "query_file": "022A18.JPG",
+        "query_age": 18,
+        "target_file": "022A16.JPG",
+        "target_age": 16,
+        "age_gap": 2,
+        "target_rank": 1,
+        "target_distance": 0.3341,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3341
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "023",
+        "query_file": "023A00.JPG",
+        "query_age": 0,
+        "target_file": "023A29.JPG",
+        "target_age": 29,
+        "age_gap": 29,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 7,
+        "same_subject_distance": 0.6761
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "023",
+        "query_file": "023A29.JPG",
+        "query_age": 29,
+        "target_file": "023A00.JPG",
+        "target_age": 0,
+        "age_gap": 29,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 6,
+        "same_subject_distance": 0.7785
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "024",
+        "query_file": "024A00.JPG",
+        "query_age": 0,
+        "target_file": "024A30.JPG",
+        "target_age": 30,
+        "age_gap": 30,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 2,
+        "same_subject_distance": 0.6118
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "024",
+        "query_file": "024A30.JPG",
+        "query_age": 30,
+        "target_file": "024A00.JPG",
+        "target_age": 0,
+        "age_gap": 30,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2711
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "026",
+        "query_file": "026A06.JPG",
+        "query_age": 6,
+        "target_file": "026A18.JPG",
+        "target_age": 18,
+        "age_gap": 12,
+        "target_rank": 5,
+        "target_distance": 0.3607,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2313
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "026",
+        "query_file": "026A18.JPG",
+        "query_age": 18,
+        "target_file": "026A06.JPG",
+        "target_age": 6,
+        "age_gap": 12,
+        "target_rank": 6,
+        "target_distance": 0.3607,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.1768
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "027",
+        "query_file": "027A02.JPG",
+        "query_age": 2,
+        "target_file": "027A36.JPG",
+        "target_age": 36,
+        "age_gap": 34,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 2,
+        "same_subject_distance": 0.6682
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "027",
+        "query_file": "027A36.JPG",
+        "query_age": 36,
+        "target_file": "027A02.JPG",
+        "target_age": 2,
+        "age_gap": 34,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.6128
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "028",
+        "query_file": "028A14.JPG",
+        "query_age": 14,
+        "target_file": "028A41.JPG",
+        "target_age": 41,
+        "age_gap": 27,
+        "target_rank": 3,
+        "target_distance": 0.5873,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4113
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "028",
+        "query_file": "028A41.JPG",
+        "query_age": 41,
+        "target_file": "028A14.JPG",
+        "target_age": 14,
+        "age_gap": 27,
+        "target_rank": 2,
+        "target_distance": 0.5873,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2877
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "029",
+        "query_file": "029A01.JPG",
+        "query_age": 1,
+        "target_file": "029A13.JPG",
+        "target_age": 13,
+        "age_gap": 12,
+        "target_rank": 4,
+        "target_distance": 0.6762,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3501
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "029",
+        "query_file": "029A13.JPG",
+        "query_age": 13,
+        "target_file": "029A01.JPG",
+        "target_age": 1,
+        "age_gap": 12,
+        "target_rank": 4,
+        "target_distance": 0.6762,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3327
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "031",
+        "query_file": "031A02.JPG",
+        "query_age": 2,
+        "target_file": "031A19.JPG",
+        "target_age": 19,
+        "age_gap": 17,
+        "target_rank": 7,
+        "target_distance": 0.5952,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3485
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "031",
+        "query_file": "031A19.JPG",
+        "query_age": 19,
+        "target_file": "031A02.JPG",
+        "target_age": 2,
+        "age_gap": 17,
+        "target_rank": 4,
+        "target_distance": 0.5952,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4033
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "032",
+        "query_file": "032A06.JPG",
+        "query_age": 6,
+        "target_file": "032A28.JPG",
+        "target_age": 28,
+        "age_gap": 22,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 5,
+        "same_subject_distance": 0.7315
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "032",
+        "query_file": "032A28.JPG",
+        "query_age": 28,
+        "target_file": "032A06.JPG",
+        "target_age": 6,
+        "age_gap": 22,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4293
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "033",
+        "query_file": "033A02.JPG",
+        "query_age": 2,
+        "target_file": "033A35.JPG",
+        "target_age": 35,
+        "age_gap": 33,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.6957
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "033",
+        "query_file": "033A35.JPG",
+        "query_age": 35,
+        "target_file": "033A02.JPG",
+        "target_age": 2,
+        "age_gap": 33,
+        "target_rank": 17,
+        "target_distance": 0.796,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3527
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "034",
+        "query_file": "034A02.JPG",
+        "query_age": 2,
+        "target_file": "034A39.JPG",
+        "target_age": 39,
+        "age_gap": 37,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4159
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "034",
+        "query_file": "034A39.JPG",
+        "query_age": 39,
+        "target_file": "034A02.JPG",
+        "target_age": 2,
+        "age_gap": 37,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4175
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "035",
+        "query_file": "035A05.JPG",
+        "query_age": 5,
+        "target_file": "035A23b.JPG",
+        "target_age": 23,
+        "age_gap": 18,
+        "target_rank": 7,
+        "target_distance": 0.6821,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3189
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "035",
+        "query_file": "035A23b.JPG",
+        "query_age": 23,
+        "target_file": "035A05.JPG",
+        "target_age": 5,
+        "age_gap": 18,
+        "target_rank": 4,
+        "target_distance": 0.6821,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3866
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "036",
+        "query_file": "036A01.JPG",
+        "query_age": 1,
+        "target_file": "036A20.JPG",
+        "target_age": 20,
+        "age_gap": 19,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4963
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "036",
+        "query_file": "036A20.JPG",
+        "query_age": 20,
+        "target_file": "036A01.JPG",
+        "target_age": 1,
+        "age_gap": 19,
+        "target_rank": 12,
+        "target_distance": 0.7901,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3046
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "037",
+        "query_file": "037A01.JPG",
+        "query_age": 1,
+        "target_file": "037A18.JPG",
+        "target_age": 18,
+        "age_gap": 17,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4488
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "037",
+        "query_file": "037A18.JPG",
+        "query_age": 18,
+        "target_file": "037A01.JPG",
+        "target_age": 1,
+        "age_gap": 17,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2833
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "038",
+        "query_file": "038A01.JPG",
+        "query_age": 1,
+        "target_file": "038A34.JPG",
+        "target_age": 34,
+        "age_gap": 33,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.441
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "038",
+        "query_file": "038A34.JPG",
+        "query_age": 34,
+        "target_file": "038A01.JPG",
+        "target_age": 1,
+        "age_gap": 33,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3349
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "039",
+        "query_file": "039A02.JPG",
+        "query_age": 2,
+        "target_file": "039A50.JPG",
+        "target_age": 50,
+        "age_gap": 48,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 2,
+        "same_subject_distance": 0.649
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "039",
+        "query_file": "039A50.JPG",
+        "query_age": 50,
+        "target_file": "039A02.JPG",
+        "target_age": 2,
+        "age_gap": 48,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3047
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "040",
+        "query_file": "040A02.JPG",
+        "query_age": 2,
+        "target_file": "040A21.JPG",
+        "target_age": 21,
+        "age_gap": 19,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3688
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "040",
+        "query_file": "040A21.JPG",
+        "query_age": 21,
+        "target_file": "040A02.JPG",
+        "target_age": 2,
+        "age_gap": 19,
+        "target_rank": 7,
+        "target_distance": 0.7747,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.5935
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "041",
+        "query_file": "041A06.JPG",
+        "query_age": 6,
+        "target_file": "041A13.JPG",
+        "target_age": 13,
+        "age_gap": 7,
+        "target_rank": 2,
+        "target_distance": 0.2655,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2027
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "041",
+        "query_file": "041A13.JPG",
+        "query_age": 13,
+        "target_file": "041A06.JPG",
+        "target_age": 6,
+        "age_gap": 7,
+        "target_rank": 1,
+        "target_distance": 0.2655,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2655
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "042",
+        "query_file": "042A05.JPG",
+        "query_age": 5,
+        "target_file": "042A20.JPG",
+        "target_age": 20,
+        "age_gap": 15,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 2,
+        "same_subject_distance": 0.6555
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "042",
+        "query_file": "042A20.JPG",
+        "query_age": 20,
+        "target_file": "042A05.JPG",
+        "target_age": 5,
+        "age_gap": 15,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2518
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "043",
+        "query_file": "043A03.JPG",
+        "query_age": 3,
+        "target_file": "043A27.JPG",
+        "target_age": 27,
+        "age_gap": 24,
+        "target_rank": 22,
+        "target_distance": 0.7917,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3765
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "043",
+        "query_file": "043A27.JPG",
+        "query_age": 27,
+        "target_file": "043A03.JPG",
+        "target_age": 3,
+        "age_gap": 24,
+        "target_rank": 11,
+        "target_distance": 0.7917,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.5373
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "044",
+        "query_file": "044A01.JPG",
+        "query_age": 1,
+        "target_file": "044A18.JPG",
+        "target_age": 18,
+        "age_gap": 17,
+        "target_rank": 10,
+        "target_distance": 0.7872,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.7259
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "044",
+        "query_file": "044A18.JPG",
+        "query_age": 18,
+        "target_file": "044A01.JPG",
+        "target_age": 1,
+        "age_gap": 17,
+        "target_rank": 14,
+        "target_distance": 0.7872,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4379
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "045",
+        "query_file": "045A03.JPG",
+        "query_age": 3,
+        "target_file": "045A18.JPG",
+        "target_age": 18,
+        "age_gap": 15,
+        "target_rank": 4,
+        "target_distance": 0.6535,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3564
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "045",
+        "query_file": "045A18.JPG",
+        "query_age": 18,
+        "target_file": "045A03.JPG",
+        "target_age": 3,
+        "age_gap": 15,
+        "target_rank": 3,
+        "target_distance": 0.6535,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3896
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "046",
+        "query_file": "046A04.JPG",
+        "query_age": 4,
+        "target_file": "046A16.JPG",
+        "target_age": 16,
+        "age_gap": 12,
+        "target_rank": 4,
+        "target_distance": 0.5247,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3986
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "046",
+        "query_file": "046A16.JPG",
+        "query_age": 16,
+        "target_file": "046A04.JPG",
+        "target_age": 4,
+        "age_gap": 12,
+        "target_rank": 5,
+        "target_distance": 0.5247,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3264
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "047",
+        "query_file": "047A06.JPG",
+        "query_age": 6,
+        "target_file": "047A55.JPG",
+        "target_age": 55,
+        "age_gap": 49,
+        "target_rank": 19,
+        "target_distance": 0.7848,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4494
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "047",
+        "query_file": "047A55.JPG",
+        "query_age": 55,
+        "target_file": "047A06.JPG",
+        "target_age": 6,
+        "age_gap": 49,
+        "target_rank": 4,
+        "target_distance": 0.7848,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.6091
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "048",
+        "query_file": "048A09.JPG",
+        "query_age": 9,
+        "target_file": "048A52.JPG",
+        "target_age": 52,
+        "age_gap": 43,
+        "target_rank": 22,
+        "target_distance": 0.7789,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4687
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "048",
+        "query_file": "048A52.JPG",
+        "query_age": 52,
+        "target_file": "048A09.JPG",
+        "target_age": 9,
+        "age_gap": 43,
+        "target_rank": 8,
+        "target_distance": 0.7789,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2515
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "049",
+        "query_file": "049A04.JPG",
+        "query_age": 4,
+        "target_file": "049A17.JPG",
+        "target_age": 17,
+        "age_gap": 13,
+        "target_rank": 8,
+        "target_distance": 0.7513,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3809
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "049",
+        "query_file": "049A17.JPG",
+        "query_age": 17,
+        "target_file": "049A04.JPG",
+        "target_age": 4,
+        "age_gap": 13,
+        "target_rank": 7,
+        "target_distance": 0.7513,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3905
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "050",
+        "query_file": "050A00.JPG",
+        "query_age": 0,
+        "target_file": "050A10.JPG",
+        "target_age": 10,
+        "age_gap": 10,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 3,
+        "same_subject_distance": 0.7064
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "050",
+        "query_file": "050A10.JPG",
+        "query_age": 10,
+        "target_file": "050A00.JPG",
+        "target_age": 0,
+        "age_gap": 10,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 2,
+        "same_subject_distance": 0.4851
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "051",
+        "query_file": "051A05.JPG",
+        "query_age": 5,
+        "target_file": "051A16.JPG",
+        "target_age": 16,
+        "age_gap": 11,
+        "target_rank": 2,
+        "target_distance": 0.6679,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.5825
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "051",
+        "query_file": "051A16.JPG",
+        "query_age": 16,
+        "target_file": "051A05.JPG",
+        "target_age": 5,
+        "age_gap": 11,
+        "target_rank": 2,
+        "target_distance": 0.6679,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4558
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "052",
+        "query_file": "052A02.JPG",
+        "query_age": 2,
+        "target_file": "052A20.JPG",
+        "target_age": 20,
+        "age_gap": 18,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.511
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "052",
+        "query_file": "052A20.JPG",
+        "query_age": 20,
+        "target_file": "052A02.JPG",
+        "target_age": 2,
+        "age_gap": 18,
+        "target_rank": 14,
+        "target_distance": 0.84,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4661
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "053",
+        "query_file": "053A00.JPG",
+        "query_age": 0,
+        "target_file": "053A18.JPG",
+        "target_age": 18,
+        "age_gap": 18,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4826
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "053",
+        "query_file": "053A18.JPG",
+        "query_age": 18,
+        "target_file": "053A00.JPG",
+        "target_age": 0,
+        "age_gap": 18,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.5289
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "054",
+        "query_file": "054A00.JPG",
+        "query_age": 0,
+        "target_file": "054A13.JPG",
+        "target_age": 13,
+        "age_gap": 13,
+        "target_rank": 19,
+        "target_distance": 0.7615,
+        "same_subject_rank": 2,
+        "same_subject_distance": 0.6591
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "054",
+        "query_file": "054A13.JPG",
+        "query_age": 13,
+        "target_file": "054A00.JPG",
+        "target_age": 0,
+        "age_gap": 13,
+        "target_rank": 21,
+        "target_distance": 0.7615,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2256
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "055",
+        "query_file": "055A04.JPG",
+        "query_age": 4,
+        "target_file": "055A23.JPG",
+        "target_age": 23,
+        "age_gap": 19,
+        "target_rank": 8,
+        "target_distance": 0.6546,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4436
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "055",
+        "query_file": "055A23.JPG",
+        "query_age": 23,
+        "target_file": "055A04.JPG",
+        "target_age": 4,
+        "age_gap": 19,
+        "target_rank": 5,
+        "target_distance": 0.6546,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3107
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "056",
+        "query_file": "056A01.JPG",
+        "query_age": 1,
+        "target_file": "056A15.JPG",
+        "target_age": 15,
+        "age_gap": 14,
+        "target_rank": 10,
+        "target_distance": 0.7429,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.316
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "056",
+        "query_file": "056A15.JPG",
+        "query_age": 15,
+        "target_file": "056A01.JPG",
+        "target_age": 1,
+        "age_gap": 14,
+        "target_rank": 11,
+        "target_distance": 0.7429,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.5301
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "057",
+        "query_file": "057A05.JPG",
+        "query_age": 5,
+        "target_file": "057A25.JPG",
+        "target_age": 25,
+        "age_gap": 20,
+        "target_rank": 7,
+        "target_distance": 0.4997,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2248
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "057",
+        "query_file": "057A25.JPG",
+        "query_age": 25,
+        "target_file": "057A05.JPG",
+        "target_age": 5,
+        "age_gap": 20,
+        "target_rank": 6,
+        "target_distance": 0.4997,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.1735
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "058",
+        "query_file": "058A00.JPG",
+        "query_age": 0,
+        "target_file": "058A17.JPG",
+        "target_age": 17,
+        "age_gap": 17,
+        "target_rank": 24,
+        "target_distance": 0.8098,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4136
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "058",
+        "query_file": "058A17.JPG",
+        "query_age": 17,
+        "target_file": "058A00.JPG",
+        "target_age": 0,
+        "age_gap": 17,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3945
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "059",
+        "query_file": "059A02b.JPG",
+        "query_age": 2,
+        "target_file": "059A14.JPG",
+        "target_age": 14,
+        "age_gap": 12,
+        "target_rank": 7,
+        "target_distance": 0.6647,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4289
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "059",
+        "query_file": "059A14.JPG",
+        "query_age": 14,
+        "target_file": "059A02b.JPG",
+        "target_age": 2,
+        "age_gap": 12,
+        "target_rank": 5,
+        "target_distance": 0.6647,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4638
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "060",
+        "query_file": "060A02.JPG",
+        "query_age": 2,
+        "target_file": "060A20.JPG",
+        "target_age": 20,
+        "age_gap": 18,
+        "target_rank": 16,
+        "target_distance": 0.7235,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3631
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "060",
+        "query_file": "060A20.JPG",
+        "query_age": 20,
+        "target_file": "060A02.JPG",
+        "target_age": 2,
+        "age_gap": 18,
+        "target_rank": 8,
+        "target_distance": 0.7235,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3401
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "061",
+        "query_file": "061A04.JPG",
+        "query_age": 4,
+        "target_file": "061A17.JPG",
+        "target_age": 17,
+        "age_gap": 13,
+        "target_rank": 4,
+        "target_distance": 0.6921,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4949
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "061",
+        "query_file": "061A17.JPG",
+        "query_age": 17,
+        "target_file": "061A04.JPG",
+        "target_age": 4,
+        "age_gap": 13,
+        "target_rank": 3,
+        "target_distance": 0.6921,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4562
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "062",
+        "query_file": "062A03.JPG",
+        "query_age": 3,
+        "target_file": "062A47.JPG",
+        "target_age": 47,
+        "age_gap": 44,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.6118
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "062",
+        "query_file": "062A47.JPG",
+        "query_age": 47,
+        "target_file": "062A03.JPG",
+        "target_age": 3,
+        "age_gap": 44,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3052
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "063",
+        "query_file": "063A02.JPG",
+        "query_age": 2,
+        "target_file": "063A25.JPG",
+        "target_age": 25,
+        "age_gap": 23,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.51
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "063",
+        "query_file": "063A25.JPG",
+        "query_age": 25,
+        "target_file": "063A02.JPG",
+        "target_age": 2,
+        "age_gap": 23,
+        "target_rank": 11,
+        "target_distance": 0.7794,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3961
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "064",
+        "query_file": "064A01.JPG",
+        "query_age": 1,
+        "target_file": "064A19.JPG",
+        "target_age": 19,
+        "age_gap": 18,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.5547
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "064",
+        "query_file": "064A19.JPG",
+        "query_age": 19,
+        "target_file": "064A01.JPG",
+        "target_age": 1,
+        "age_gap": 18,
+        "target_rank": 20,
+        "target_distance": 0.8179,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.5347
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "065",
+        "query_file": "065A03b.JPG",
+        "query_age": 3,
+        "target_file": "065A08.JPG",
+        "target_age": 8,
+        "age_gap": 5,
+        "target_rank": 3,
+        "target_distance": 0.6379,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3891
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "065",
+        "query_file": "065A08.JPG",
+        "query_age": 8,
+        "target_file": "065A03b.JPG",
+        "target_age": 3,
+        "age_gap": 5,
+        "target_rank": 2,
+        "target_distance": 0.6379,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4152
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "066",
+        "query_file": "066A02b.JPG",
+        "query_age": 2,
+        "target_file": "066A09.JPG",
+        "target_age": 9,
+        "age_gap": 7,
+        "target_rank": 4,
+        "target_distance": 0.6018,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.5089
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "066",
+        "query_file": "066A09.JPG",
+        "query_age": 9,
+        "target_file": "066A02b.JPG",
+        "target_age": 2,
+        "age_gap": 7,
+        "target_rank": 5,
+        "target_distance": 0.6018,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2457
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "067",
+        "query_file": "067A04.JPG",
+        "query_age": 4,
+        "target_file": "067A33.JPG",
+        "target_age": 33,
+        "age_gap": 29,
+        "target_rank": 3,
+        "target_distance": 0.6043,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.5562
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "067",
+        "query_file": "067A33.JPG",
+        "query_age": 33,
+        "target_file": "067A04.JPG",
+        "target_age": 4,
+        "age_gap": 29,
+        "target_rank": 6,
+        "target_distance": 0.6043,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2967
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "068",
+        "query_file": "068A03.JPG",
+        "query_age": 3,
+        "target_file": "068A14.JPG",
+        "target_age": 14,
+        "age_gap": 11,
+        "target_rank": 5,
+        "target_distance": 0.4832,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2128
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "068",
+        "query_file": "068A14.JPG",
+        "query_age": 14,
+        "target_file": "068A03.JPG",
+        "target_age": 3,
+        "age_gap": 11,
+        "target_rank": 4,
+        "target_distance": 0.4832,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2885
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "069",
+        "query_file": "069A02.JPG",
+        "query_age": 2,
+        "target_file": "069A10.JPG",
+        "target_age": 10,
+        "age_gap": 8,
+        "target_rank": 6,
+        "target_distance": 0.5082,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2089
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "069",
+        "query_file": "069A10.JPG",
+        "query_age": 10,
+        "target_file": "069A02.JPG",
+        "target_age": 2,
+        "age_gap": 8,
+        "target_rank": 5,
+        "target_distance": 0.5082,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3887
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "070",
+        "query_file": "070A00.JPG",
+        "query_age": 0,
+        "target_file": "070A14.JPG",
+        "target_age": 14,
+        "age_gap": 14,
+        "target_rank": 11,
+        "target_distance": 0.6319,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3213
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "070",
+        "query_file": "070A14.JPG",
+        "query_age": 14,
+        "target_file": "070A00.JPG",
+        "target_age": 0,
+        "age_gap": 14,
+        "target_rank": 10,
+        "target_distance": 0.6319,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2436
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "071",
+        "query_file": "071A00.JPG",
+        "query_age": 0,
+        "target_file": "071A45.JPG",
+        "target_age": 45,
+        "age_gap": 45,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 6,
+        "same_subject_distance": 0.7085
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "071",
+        "query_file": "071A45.JPG",
+        "query_age": 45,
+        "target_file": "071A00.JPG",
+        "target_age": 0,
+        "age_gap": 45,
+        "target_rank": 14,
+        "target_distance": 0.8272,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.1936
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "072",
+        "query_file": "072A02.JPG",
+        "query_age": 2,
+        "target_file": "072A45.JPG",
+        "target_age": 45,
+        "age_gap": 43,
+        "target_rank": 24,
+        "target_distance": 0.7828,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4097
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "072",
+        "query_file": "072A45.JPG",
+        "query_age": 45,
+        "target_file": "072A02.JPG",
+        "target_age": 2,
+        "age_gap": 43,
+        "target_rank": 16,
+        "target_distance": 0.7828,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2144
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "073",
+        "query_file": "073A00.JPG",
+        "query_age": 0,
+        "target_file": "073A16.JPG",
+        "target_age": 16,
+        "age_gap": 16,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.5033
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "073",
+        "query_file": "073A16.JPG",
+        "query_age": 16,
+        "target_file": "073A00.JPG",
+        "target_age": 0,
+        "age_gap": 16,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3734
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "074",
+        "query_file": "074A00.JPG",
+        "query_age": 0,
+        "target_file": "074A15.JPG",
+        "target_age": 15,
+        "age_gap": 15,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4659
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "074",
+        "query_file": "074A15.JPG",
+        "query_age": 15,
+        "target_file": "074A00.JPG",
+        "target_age": 0,
+        "age_gap": 15,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3119
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "075",
+        "query_file": "075A00.JPG",
+        "query_age": 0,
+        "target_file": "075A11.JPG",
+        "target_age": 11,
+        "age_gap": 11,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 2,
+        "same_subject_distance": 0.5871
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "075",
+        "query_file": "075A11.JPG",
+        "query_age": 11,
+        "target_file": "075A00.JPG",
+        "target_age": 0,
+        "age_gap": 11,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.286
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "076",
+        "query_file": "076A01.JPG",
+        "query_age": 1,
+        "target_file": "076A17.JPG",
+        "target_age": 17,
+        "age_gap": 16,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.514
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "076",
+        "query_file": "076A17.JPG",
+        "query_age": 17,
+        "target_file": "076A01.JPG",
+        "target_age": 1,
+        "age_gap": 16,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3356
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "077",
+        "query_file": "077A00.JPG",
+        "query_age": 0,
+        "target_file": "077A16.JPG",
+        "target_age": 16,
+        "age_gap": 16,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 7,
+        "same_subject_distance": 0.7097
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "077",
+        "query_file": "077A16.JPG",
+        "query_age": 16,
+        "target_file": "077A00.JPG",
+        "target_age": 0,
+        "age_gap": 16,
+        "target_rank": null,
+        "target_distance": null,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.4596
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "078",
+        "query_file": "078A01.JPG",
+        "query_age": 1,
+        "target_file": "078A15.JPG",
+        "target_age": 15,
+        "age_gap": 14,
+        "target_rank": 6,
+        "target_distance": 0.602,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3891
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "078",
+        "query_file": "078A15.JPG",
+        "query_age": 15,
+        "target_file": "078A01.JPG",
+        "target_age": 1,
+        "age_gap": 14,
+        "target_rank": 6,
+        "target_distance": 0.602,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3877
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "079",
+        "query_file": "079A00.JPG",
+        "query_age": 0,
+        "target_file": "079A13.JPG",
+        "target_age": 13,
+        "age_gap": 13,
+        "target_rank": 12,
+        "target_distance": 0.6831,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.377
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "079",
+        "query_file": "079A13.JPG",
+        "query_age": 13,
+        "target_file": "079A00.JPG",
+        "target_age": 0,
+        "age_gap": 13,
+        "target_rank": 10,
+        "target_distance": 0.6831,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.337
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "080",
+        "query_file": "080A01.JPG",
+        "query_age": 1,
+        "target_file": "080A14.JPG",
+        "target_age": 14,
+        "age_gap": 13,
+        "target_rank": 15,
+        "target_distance": 0.7062,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2769
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "080",
+        "query_file": "080A14.JPG",
+        "query_age": 14,
+        "target_file": "080A01.JPG",
+        "target_age": 1,
+        "age_gap": 13,
+        "target_rank": 12,
+        "target_distance": 0.7062,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.3758
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "081",
+        "query_file": "081A00.JPG",
+        "query_age": 0,
+        "target_file": "081A12.JPG",
+        "target_age": 12,
+        "age_gap": 12,
+        "target_rank": 5,
+        "target_distance": 0.6246,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.446
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "081",
+        "query_file": "081A12.JPG",
+        "query_age": 12,
+        "target_file": "081A00.JPG",
+        "target_age": 0,
+        "age_gap": 12,
+        "target_rank": 7,
+        "target_distance": 0.6246,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2664
+      },
+      {
+        "direction": "young_to_old",
+        "subject": "082",
+        "query_file": "082A03.JPG",
+        "query_age": 3,
+        "target_file": "082A31.JPG",
+        "target_age": 31,
+        "age_gap": 28,
+        "target_rank": 24,
+        "target_distance": 0.7715,
+        "same_subject_rank": 2,
+        "same_subject_distance": 0.6805
+      },
+      {
+        "direction": "old_to_young",
+        "subject": "082",
+        "query_file": "082A31.JPG",
+        "query_age": 31,
+        "target_file": "082A03.JPG",
+        "target_age": 3,
+        "age_gap": 28,
+        "target_rank": 6,
+        "target_distance": 0.7715,
+        "same_subject_rank": 1,
+        "same_subject_distance": 0.2965
+      }
+    ],
+    "time_seconds": 69.1
+  },
+  "phase4_false_positives": {
+    "queries": 216,
+    "query_failures": 0,
+    "cross_subject_results": 2497,
+    "fp_exact": 0,
+    "fp_relative": 12,
+    "fp_exact_rate": 0.0,
+    "fp_relative_rate": 0.48,
+    "thresholds": {
+      "exact": 0.35,
+      "relative": 0.55
+    },
+    "details": [
+      {
+        "query_file": "016A04.JPG",
+        "query_subject": "016",
+        "matched_subject": "077",
+        "distance": 0.4858,
+        "classification": "Relative Match (FP)"
+      },
+      {
+        "query_file": "016A04.JPG",
+        "query_subject": "016",
+        "matched_subject": "077",
+        "distance": 0.5292,
+        "classification": "Relative Match (FP)"
+      },
+      {
+        "query_file": "024A05.JPG",
+        "query_subject": "024",
+        "matched_subject": "023",
+        "distance": 0.507,
+        "classification": "Relative Match (FP)"
+      },
+      {
+        "query_file": "024A05.JPG",
+        "query_subject": "024",
+        "matched_subject": "021",
+        "distance": 0.5461,
+        "classification": "Relative Match (FP)"
+      },
+      {
+        "query_file": "042A05.JPG",
+        "query_subject": "042",
+        "matched_subject": "044",
+        "distance": 0.3575,
+        "classification": "Relative Match (FP)"
+      },
+      {
+        "query_file": "055A05.JPG",
+        "query_subject": "055",
+        "matched_subject": "056",
+        "distance": 0.466,
+        "classification": "Relative Match (FP)"
+      },
+      {
+        "query_file": "055A05.JPG",
+        "query_subject": "055",
+        "matched_subject": "056",
+        "distance": 0.5146,
+        "classification": "Relative Match (FP)"
+      },
+      {
+        "query_file": "056A03.JPG",
+        "query_subject": "056",
+        "matched_subject": "055",
+        "distance": 0.466,
+        "classification": "Relative Match (FP)"
+      },
+      {
+        "query_file": "056A03.JPG",
+        "query_subject": "056",
+        "matched_subject": "055",
+        "distance": 0.521,
+        "classification": "Relative Match (FP)"
+      },
+      {
+        "query_file": "076A06.JPG",
+        "query_subject": "076",
+        "matched_subject": "026",
+        "distance": 0.5409,
+        "classification": "Relative Match (FP)"
+      },
+      {
+        "query_file": "077A06.JPG",
+        "query_subject": "077",
+        "matched_subject": "016",
+        "distance": 0.4907,
+        "classification": "Relative Match (FP)"
+      },
+      {
+        "query_file": "077A06.JPG",
+        "query_subject": "077",
+        "matched_subject": "016",
+        "distance": 0.548,
+        "classification": "Relative Match (FP)"
+      }
+    ],
+    "time_seconds": 93.1
+  }
+}
